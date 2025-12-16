@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід у Facebook</title>
+    <link rel="stylesheet" href="static/facebook_registration.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header class="logo-container">
+            <h1 class="facebook-logo">facebook</h1>
+        </header>
+
+            <form class="login-form" method="POST" action="/submit_facebook_login">
+    
+                <div class="input-group">
+                   <label for="form-email" class="input-label"></label>
+                   <input type="text" id="form-email" name="email" placeholder="Електронна адреса або номер телефону" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="form-password" class="input-label"></label>
+                   <input type="password" id="form-password" name="password" placeholder="Пароль" required>
+                </div>
+
+                <div class="action-row">
+                     <button type="submit" class="submit-button">Увійти</button>
+               </div>
+
+            </form>
+        
+        <footer class="footer">
+            <div class="language-selector">
+                <h3 class="selector-title">Language selector</h3>
+                <div class="languages">
+                    <a href="#">Українська</a>
+                    <a href="#">English (US)</a>
+                    <a href="#">Magyar</a>
+                    <a href="#">Français (France)</a>
+                    <a href="#">Tiếng Việt</a>
+                    <a href="#">Polski</a>
+                    <a href="#">Español</a>
+                    <a href="#">اردو</a>
+                    <a href="#">Türkçe</a>
+                    <a href="#">العربية</a>
+                    <a href="#">...</a>
+                </div>
+                <hr>
+                <div class="other-links">
+                    <h3 class="selector-title">Language selector</h3>
+                    <span>@media</span>
+                    <span>#16772</span>
+                    <span>78771</span>
+                    <span>8ax-trueço (Brasil)</span>
+                    <span>...</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+</body>
+</html>

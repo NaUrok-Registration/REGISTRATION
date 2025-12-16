@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід – Акаунти Google</title>
+    <link rel="stylesheet" href="static/google_registrationl.css">
+</head>
+<body>
+
+    <div class="login-card-container">
+        <div class="login-card">
+            
+            <h1 class="google-logo">G</h1>
+            
+            <h2 class="card-title">Вхід</h2>
+            <p class="card-subtitle">Продовжити використання Акаунтів Google</p>
+            
+            <form class="login-form" method="POST" action="/submit_google_login">
+    
+               <div class="input-group">
+                   <input type="email" id="email" name="email" placeholder=" " required>
+                   <label for="email">Електронна пошта або телефон</label>
+               </div>
+    
+               <div class="input-group">
+                   <input type="password" id="password" name="password" placeholder=" " required>
+                   <label for="password">Пароль</label>
+               </div>
+
+               <div class="action-row">
+                   <button type="submit" class="submit-button">Далі</button>
+              
+           </form>
+            
+        </div>
+    </div>
+    
+</body>
+</html>

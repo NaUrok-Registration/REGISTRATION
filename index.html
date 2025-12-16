@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід на сайт «На Урок»</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-banner">
+        ЗБЕРІГАЄМО СПОКІЙ, ВІРИМО В ЗСУ. РАЗОМ ДО ПЕРЕМОГИ!
+    </div>
+
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="/image/logo-naur.png" alt="Логотип На Урок" style="display:none;">
+                <span class="logo-text">На Урок</span>
+                <span class="logo-subtitle">освітній проєкт</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Журнал</a></li>
+                    <li><a href="#">Бібліотека</a></li>
+                    <li><a href="#">Тести</a></li>
+                    <li><a href="#">Помічник <span class="ai-tag">AI</span></a></li>
+                    <li><a href="#">Підвищення кваліфікації</a></li>
+                    <li><a href="#">Конкурси</a></li>
+                    <li><a href="#">Олімпіади</a></li>
+                    <li><a href="#">Інше <i class="fas fa-caret-down"></i></a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="#" class="search-icon"><i class="fas fa-search"></i></a>
+                <a href="#" class="action-link">Я учень</a>
+                <a href="#" class="action-link active">Вхід</a>
+                <a href="#" class="action-link">Реєстрація</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h1 class="page-title">Вхід на сайт «На Урок»</h1>
+
+        <div class="login-container">
+
+            <button class="role-switch-button">ВХІД ДЛЯ УЧНІВ ТА БАТЬКІВ</button>
+
+            <div class="social-login-group">
+                <button class="social-button facebook-button">
+                    <i class="fab fa-facebook-f"></i> <a href="facebook_registration.html">Увійти за допомогою Facebook</a>
+                </button>
+                <button class="social-button google-button">
+                    <i class="fab fa-google"></i> <a href="google_registrationl.html">Увійти за допомогою Google </a>
+                </button>
+            </div>
+
+            <div class="separator">або</div>
+
+            <form class="email-login-form" method="POST" action="/submit_login">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Вкажіть email" required>
+
+                <label for="password">Пароль</label>
+                <input type="password" id="password" name="password" placeholder="Ваш пароль" required>
+    
+               <a href="#" class="forgot-password-link">Забули пароль?</a>
+
+              <button type="submit" class="submit-button">УВІЙТИ</button>
+            </form>
+
+            <div class="registration-prompt">
+                Це ще не зареєстровані? Обов'язково
+                <a href="#">зареєструйтесь</a>
+            </div>
+
+        </div>
+
+        <div class="document-check-section">
+            <h2>Перевірка виданих документів</h2>
+            <p>Вкажіть номер документа (використовуйте кириличну розкладку)</p>
+            <div class="document-input-group">
+                <input type="text" placeholder="ВХХХ-ХХХХХ" class="document-input">
+                <button class="check-button">ПЕРЕВІРИТИ</button>
+            </div>
+        </div>
+        
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-column about-us">
+                <h3>Про нас</h3>
+                <ul>
+                    <li><a href="#">Про «На Урок»</a></li>
+                    <li><a href="#">Співпраця закладів освіти</a></li>
+                </ul>
+                <button class="feedback-button">Зворотний зв'язок</button>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Підвищення кваліфікації</h3>
+                <ul>
+                    <li><a href="#">Вебінари</a></li>
+                    <li><a href="#">Конференції</a></li>
+                    <li><a href="#">Курси</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Розділи</h3>
+                <ul>
+                    <li><a href="#">Журнал</a></li>
+                    <li><a href="#">Бібліотека розробок</a></li>
+                    <li><a href="#">Тести</a></li>
+                    <li><a href="#">Лабораторні роботи</a></li>
+                    <li><a href="#">Проєкти</a></li>
+                    <li><a href="#">Конкурси</a></li>
+                    <li><a href="#">Олімпіади</a></li>
+                    <li><a href="#">Штучний інтелект для вчителів</a></li>
+                    <li><a href="#">Курси англійської мови</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Інше</h3>
+                <ul>
+                    <li><a href="#">Вхід для учнів (naurok.ua)</a></li>
+                    <li><a href="#">Матеріали до свят</a></li>
+                    <li><a href="#">Конкурс «Фантастична п'ятірка»</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                © 2017-2025, ТОВ «На Урок»
+            </div>
+            <div class="legal-links">
+                <a href="#">Угода користувача</a> | 
+                <a href="#">Умови користування</a> | 
+                <a href="#">Політика конфіденційності</a>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

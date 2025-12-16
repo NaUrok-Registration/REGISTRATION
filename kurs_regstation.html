@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація на курс — На Урок</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* === БАЗОВІ СТИЛІ ТА ФОН === */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 40px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #1a73e8;
+        }
+
+        /* --- КАРТКА РЕЄСТРАЦІЇ --- */
+        .reg-card {
+            background-color: white;
+            width: 100%;
+            max-width: 480px;
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+            text-align: center;
+        }
+        
+        /* Заголовки */
+        .logo-text {
+            font-size: 28px;
+            font-weight: bold;
+            color: #f44336;
+            margin-bottom: 5px;
+        }
+
+        .card-title {
+            font-size: 24px;
+            font-weight: 500;
+            color: #333;
+            margin: 10px 0 25px 0;
+        }
+        
+        .course-name {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* --- ФОРМА ВВЕДЕННЯ --- */
+        .registration-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px; /* Зменшений проміжок між полями */
+        }
+        
+        .input-group {
+            position: relative;
+        }
+
+        /* Групування для імені та прізвища в один рядок */
+        .name-group {
+            display: flex;
+            gap: 15px;
+        }
+        .name-group input {
+            flex: 1;
+        }
+
+        .input-group input[type="text"],
+        .input-group input[type="email"],
+        .input-group input[type="password"],
+        .input-group input[type="date"] {
+            width: 100%;
+            padding: 14px 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+            /* Стилі для поля date, щоб воно виглядало як інші */
+            color: #333; 
+        }
+
+        .input-group input:focus {
+            border-color: #f44336;
+            box-shadow: 0 0 0 1px #f44336;
+        }
+        
+        /* Зміна кольору тексту для input[type="date"] поки не вибрана дата */
+        .input-group input[type="date"]:not([value]) {
+             color: #999; 
+        }
+
+
+        /* --- КНОПКА РЕЄСТРАЦІЇ --- */
+        .submit-button {
+            background-color: #f44336;
+            color: white;
+            border: none;
+            padding: 14px 24px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 20px;
+        }
+
+        .submit-button:hover {
+            background-color: #d32f2f;
+        }
+
+        /* --- НИЖНІ ПОСИЛАННЯ --- */
+        .login-link {
+            font-size: 14px;
+            margin-top: 25px;
+            color: #555;
+        }
+        
+        .login-link a {
+            font-weight: 500;
+            color: #f44336;
+        }
+        
+        /* --- АДАПТИВНІСТЬ --- */
+        @media (max-width: 600px) {
+            body {
+                padding-top: 20px;
+                background-color: white;
+            }
+            .reg-card {
+                max-width: 100%;
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+                padding: 20px;
+            }
+            .name-group {
+                flex-direction: column; /* Ім'я та прізвище одне під одним на мобільному */
+                gap: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="reg-card">
+        
+        <div class="logo-text">На Урок</div>
+        <h2 class="card-title">Реєстрація на курс</h2>
+        <div class="course-name">
+            "Інноваційні методи викладання НУШ: Базовий рівень"
+        </div>
+        
+        <form class="registration-form" onsubmit="alert('Успішна реєстрація на курс! (Демонстрація)'); return false;">
+            
+            <div class="name-group">
+                <div class="input-group">
+                    <input type="text" id="first-name" placeholder="Ім'я" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="last-name" placeholder="Прізвище" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Електронна пошта" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Пароль " required minlength="8">
+            </div>
+
+            <div class="input-group">
+                <input type="date" id="dob" name="dob" placeholder="Дата народження" required value="">
+            </div>
+
+            <div style="text-align: left; font-size: 13px; color: #777; margin-top: 5px;">
+                <input type="checkbox" id="terms" required> 
+                <label for="terms">Я погоджуюсь з <a href="#">Умовами курсу</a> та <a href="#">Політикою конфіденційності</a></label>
+            </div>
+            
+            <form class="registration-form" method="POST" action="/submit_course_reg">
+    <button type="submit" class="submit-button">
+        ЗАРЕЄСТРУВАТИСЯ НА КУРС 
+    </button>
+</form>
+            
+        </form>
+        
+        <div class="login-link">
+            Забули пароль? <a href="google_registrationl.html">Забули пароль?</a>
+        </div>
+        
+    </div>
+    <script>
+        document.querySelector('.reg-button').addEventListener('click', function() {
+            alert('Дякуємо! Ви перенаправляєтесь на сторінку реєстрації.');
+        });
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Підвищення кваліфікації | Курси НУШ — На Урок</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* === БАЗОВІ СТИЛІ === */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: #1a73e8; /* Залишаємо синій для гіперпосилань */
+        }
+        
+        .read-more-button a {
+            color: white; /* Колір посилання всередині червоної кнопки */
+        }
+
+
+        /* --- 1. ТОП-БАНЕР --- */
+        .top-banner {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 8px 15px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* --- 2. HEADER/НАВІГАЦІЯ --- */
+        .main-header {
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            white-space: nowrap;
+            margin-right: 30px;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #f44336;
+        }
+
+        .logo-subtitle {
+            font-size: 10px;
+            color: #777;
+            margin-top: -5px;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 15px;
+        }
+
+        .main-nav ul li a {
+            display: block;
+            padding: 10px 0;
+            color: #555;
+            font-size: 15px;
+            white-space: nowrap;
+        }
+
+        .main-nav ul li a:hover {
+            color: #f44336;
+        }
+        
+        /* --- 3. ОСНОВНИЙ КОНТЕНТ/СІТКА --- */
+        .content-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .main-content {
+            display: block;
+        }
+        
+        .content-area {
+            padding: 10px 0;
+        }
+        
+        .content-area h1 {
+            font-size: 30px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        /* Стиль для опису курсу */
+        .course-details {
+            font-size: 18px;
+            color: #f44336;
+            margin-bottom: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-left: 5px solid #ffc107;
+            padding-left: 10px;
+        }
+        
+        .course-details i {
+            font-size: 22px;
+        }
+
+        .content-area p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        /* --- СЕКЦІЯ РОЗКЛАДУ --- */
+        .schedule-section {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 25px 30px;
+            margin: 30px 0;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .schedule-section h3 {
+            font-size: 22px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .schedule-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+        }
+        
+        .schedule-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            color: #555;
+            flex-basis: calc(50% - 10px); /* Два елементи в рядку на великому екрані */
+        }
+
+        .schedule-item i {
+            color: #f44336;
+            font-size: 20px;
+        }
+        
+        .schedule-note {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px dashed #eee;
+            font-style: italic;
+            font-size: 14px;
+            color: #777;
+        }
+        
+        /* Сітка карток та Блок питань залишаються без змін */
+        .info-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .nush-section {
+            /* ... стилі залишаються ... */
+            background-color: white;
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+            margin-top: 30px;
+        }
+        
+        .nush-section h2 {
+            font-size: 24px;
+            color: #f44336;
+            margin-top: 0;
+            border-bottom: 2px solid #f44336;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        
+        /* Кнопка */
+        .read-more-button {
+            background-color: #f44336;
+            color: white;
+            border: none;
+            padding: 0; /* Прибираємо паддінг з кнопки */
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .read-more-button a {
+            display: block;
+            padding: 12px 25px; /* Переносимо паддінг на посилання */
+            color: white; /* Встановлюємо білий колір тексту посилання */
+            text-transform: uppercase;
+        }
+
+        /* === АДАПТИВНІСТЬ (MOBILE) === */
+        @media (max-width: 900px) {
+            
+            .content-wrapper {
+                padding: 0 15px;
+            }
+            .main-nav {
+                display: none;
+            }
+            .info-cards-grid {
+                grid-template-columns: 1fr;
+            }
+            .content-area h1 {
+                font-size: 24px;
+            }
+            .course-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+                font-size: 16px;
+            }
+            .schedule-item {
+                 flex-basis: 100%; /* Один елемент в рядку на мобільному */
+            }
+            .nush-section {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">
+        ЗБЕРІГАЄМО СПОКІЙ, ВІРИМО В ЗСУ. РАЗОМ ДО ПЕРЕМОГИ!
+    </div>
+
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-text">На Урок</span>
+                <span class="logo-subtitle">освітній проєкт</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Журнал</a></li>
+                    <li><a href="#">Бібліотека</a></li>
+                    <li><a href="#">Тести</a></li>
+                    <li><a href="#">Помічник <span style="color:#ff9800;">AI</span></a></li>
+                    <li><a href="#" style="font-weight: bold; color: #f44336;">Підвищення кваліфікації</a></li>
+                    <li><a href="#">Конкурси</a></li>
+                    <li><a href="#">Олімпіади</a></li>
+                    <li><a href="#">Інше <i class="fas fa-caret-down"></i></a></li>
+                </ul>
+            </nav>
+            </div>
+    </header>
+
+    <div class="content-wrapper">
+        <div class="main-content">
+            
+            <section class="content-area">
+                
+                <h1>Онлайн-курс: Інноваційні методи викладання НУШ</h1>
+                
+                <div class="course-details">
+                    <i class="fas fa-calendar-alt"></i> Тривалість: **2 тижні** (5 уроків)
+                </div>
+                
+                <p>Курси підвищення кваліфікації вчителів представляють різноманітні напрями: запровадження інноваційних технологій, застосування психологічних прийомів для мотивації учнів, інклюзивна освіта, проєктна діяльність у закладах освіти та багато інших. Тому кожен учасник освітнього процесу має змогу обрати курс, орієнтуючись на власні інтереси.</p>
+                
+                <div class="schedule-section">
+                    <h3><i class="fas fa-clock"></i> Розклад курсу</h3>
+                    <div class="schedule-info">
+                        <div class="schedule-item">
+                            <i class="fas fa-video"></i> **Формат:** Онлайн-трансляція
+                        </div>
+                        <div class="schedule-item">
+                            <i class="fas fa-calendar-check"></i> **Старт:** 10 січня
+                        </div>
+                        <div class="schedule-item">
+                            <i class="fas fa-history"></i> **Тривалість:** 2 тижні (5 уроків)
+                        </div>
+                        <div class="schedule-item">
+                            <i class="fas fa-check-circle"></i> **Доступ:** Усі уроки залишаються в записі!
+                        </div>
+                    </div>
+                    <div class="schedule-note">
+                        Ви зможете переглянути уроки у зручний для вас час необмежену кількість разів після закінчення курсу.
+                    </div>
+                </div>
+                
+                <div class="info-cards-grid">
+                    <div class="info-card">
+                        <div class="card-icon-bg icon-yellow-squares"></div>
+                        <h3>Підвищуйте кваліфікацію на онлайн-курсах</h3>
+                        <p class="card-text">Переглядайте матеріали курсів у зручний час.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon-bg icon-ukraine"></div>
+                        <h3>Навчайтесь у відомих експертів</h3>
+                        <p class="card-text">Отримуйте знання від практиків із усієї України.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon-bg icon-dots"></div>
+                        <h3>Обирайте курси, які вас цікавлять</h3>
+                        <p class="card-text">Створюйте власну траєкторію професійного підвищення кваліфікації.</p>
+                    </div>
+                </div>
+                
+                <div class="nush-section">
+                    <h2>Важливі Курси: НУШ — Нова українська школа</h2>
+                    <p>Бажаєте бути в авангарді змін? Ми зібрали найактуальніші питання про реформу НУШ, відповіді на які ви отримаєте, зареєструвавшись на наших спеціалізованих курсах:</p>
+
+                    <ul class="question-list">
+                        <li class="question-item">
+                            <h4>Як працювати з НУШ? <i class="fas fa-chevron-down"></i></h4>
+                            <div class="answer">Наші курси надають покрокові інструкції щодо впровадження нових методик, роботи з освітніми просторами та документацією НУШ, а також ефективної взаємодії з батьками.</div>
+                        </li>
+                        <li class="question-item">
+                            <h4>Які теми вивчають вчителі НУШ? <i class="fas fa-chevron-down"></i></h4>
+                            <div class="answer">Основні теми включають: інтегроване навчання, формувальне оцінювання, розвиток soft skills (м'яких навичок), ігрові технології в освіті та організація STEM-освіти.</div>
+                        </li>
+                        <li class="question-item">
+                            <h4>Які предмети найважливіші для реформи НУШ? <i class="fas fa-chevron-down"></i></h4>
+                            <div class="answer">Особлива увага приділяється інтегрованим курсам, а також методикам викладання математики, української мови та природничих дисциплін через призму компетентнісного підходу.</div>
+                        </li>
+                        <li class="question-item">
+                            <h4>Яка зарплатня вчителів буде після проходження курсів? <i class="fas fa-chevron-down"></i></h4>
+                            <div class="answer">Проходження курсів підвищення кваліфікації є обов'язковою умовою для щорічної атестації та має прямий вплив на підвищення категорії та розмір заробітної плати відповідно до чинного законодавства.</div>
+                        </li>
+                        <li class="question-item">
+                            <h4>Як проходитимуть олімпіади для учнів НУШ? <i class="fas fa-chevron-down"></i></h4>
+                            <div class="answer">Ми пропонуємо курси з підготовки до нових форматів олімпіад, які орієнтовані на застосування компетентностей, а не лише на теоретичні знання.</div>
+                        </li>
+                        <li class="question-item">
+                            <h4>Як оцінювати успіхи учнів в рамках НУШ? <i class="fas fa-chevron-down"></i></h4>
+                            <div class="answer">Наші курси детально розкривають принципи формувального та підсумкового оцінювання, використання свідоцтва досягнень та критерії відслідковування прогресу учня.</div>
+                        </li>
+                    </ul>
+
+                    <button class="read-more-button">
+                        <a href="kurs_regstation.html">ЗАРЕЄСТРУВАТИСЯ НА КУРС «ІННОВАЦІЙНІ МЕТОДИ НУШ»</a>
+                    </button>
+                </div>
+                
+            </section>
+
+        </div>
+    </div>
+    
+    <script>
+        document.querySelectorAll('.question-item h4').forEach(header => {
+            header.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                // Закриваємо всі відкриті відповіді
+                document.querySelectorAll('.answer').forEach(ans => {
+                    if (ans !== answer) {
+                        ans.style.display = 'none';
+                    }
+                });
+                document.querySelectorAll('.question-item i').forEach(ic => {
+                    if (ic !== icon) {
+                        ic.classList.remove('fa-chevron-up');
+                        ic.classList.add('fa-chevron-down');
+                    }
+                });
+                
+                // Відкриваємо/закриваємо поточну відповідь
+                if (answer.style.display === 'block') {
+                    answer.style.display = 'none';
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                } else {
+                    answer.style.display = 'block';
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                }
+            });
+        });
+        
+        // Видалено alert, оскільки тепер кнопка веде на course_registration.html
+    </script>
+    
+</body>
+</html>
